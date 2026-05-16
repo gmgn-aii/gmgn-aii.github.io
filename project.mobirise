@@ -1,0 +1,189 @@
+{
+  "settings": {
+    "name": "gmgn-aii",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/gmgn.ai-favicon.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://gmgn-aii.github.io/sitemap.xml/\n",
+    "mbrsiteDomain": "lcw8mfeydu",
+    "imageResize": false,
+    "usedWebp": false,
+    "sitemapSwitcher": true,
+    "sitemapSwitcherAuto": "on",
+    "siteUrl": "https://gmgn-aii.github.io/",
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 6,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "GMGN.AI | Home Official Website",
+        "meta_descr": "GMGN.ai is an AI-powered crypto trading platform focused on meme coins, offering smart money tracking, copy trading, token analytics, and automated trading tools across multiple blockchains.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://gmgn.ai/?chain=sol\"><img src=\"@PROJECT_PATH@/assets/images/gmgn.ai-1.png\" alt=\"gmgn.ai\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vjNlU6t86C",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-2"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://gmgn.ai/?chain=sol\"><img src=\"@PROJECT_PATH@/assets/images/gmgn.ai-2.png\" alt=\"gmgn.ai\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vjNlUhScGJ",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-3"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://gmgn.ai/?chain=sol\"><img src=\"@PROJECT_PATH@/assets/images/gmgn.ai-3.png\" alt=\"gmgn.ai\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vjNlUt2F2p",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-4"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\">\n            <b><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.AI</a> | Home Official Website</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a>: The Rise of an AI-Powered Meme Coin Trading Platform</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.AI</a> has emerged as one of the most talked-about platforms in the high-risk, high-speed world of meme coin trading. Built for traders seeking early access to trending tokens across chains like Solana, Ethereum, Base, and BNB Smart Chain, the platform combines real-time analytics, automated trading tools, copy trading, and wallet tracking into a single ecosystem.<br><br>As meme coin speculation exploded during the 2024–2026 crypto cycles, platforms such as <a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> gained traction by promising something every trader wants: speed, data, and an informational edge.<br><br><b>What Is GMGN.ai?<br></b><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> is a decentralized crypto trading and analytics platform focused primarily on meme tokens and early-stage on-chain opportunities. The platform provides tools that help traders discover new tokens, monitor “smart money” wallets, automate trading strategies, and analyze token risks before entering trades.<br><br>The company positions itself as a “multi-chain meme trading terminal,” emphasizing fast execution and real-time market intelligence. According to its documentation, GMGN.ai supports networks including Solana, Ethereum, Base, Tron, and BNB Chain.<br><br>Users can access the platform through its web interface as well as Telegram-based trading bots and alert systems.<br><br><b>Core Features<br>1. Real-Time Token Discovery :-<br></b>One of <a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai </a>biggest attractions is its ability to monitor newly launched tokens across decentralized exchanges and launchpads. The platform continuously scans ecosystems such as Pump.fun and Raydium for emerging meme coins.<br><br>This allows traders to identify low-market-cap projects within minutes of launch — a critical advantage in meme coin trading, where prices can rise or collapse rapidly.<br><br><b>2. Smart Money Tracking :-<br></b><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> tracks wallets associated with profitable traders and large holders, often referred to as “smart money.” Users can monitor wallet activity, profit-and-loss performance, and token accumulation patterns.<br><br>This feature appeals to traders who believe following experienced wallets can improve trading decisions.<br><br><b>3. Copy Trading :-<br></b>The platform also offers copy trading functionality, enabling users to automatically mirror trades executed by selected wallets or traders.<br><br>Copy trading has become increasingly popular in decentralized finance because it lowers the technical barrier for newer users. Instead of researching tokens independently, users can replicate the strategies of high-performing traders.<br><br><b>4. Sniper Bots and Automation :-<br></b><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> includes automated trading tools commonly called “sniper bots.” These systems can buy tokens immediately after launch or execute trades based on predefined conditions.<br>Additional automation tools include:<br>.&nbsp; Take-profit and stop-loss orders<br>.&nbsp; Auto-buy triggers<br>.&nbsp; Trailing stop systems<br>.&nbsp; Telegram trade execution<br>The goal is to reduce manual execution delays in extremely volatile markets.<br><br><b>5. Security and Risk Analysis :-<br></b>The platform attempts to help traders avoid scams by analyzing token contracts and liquidity conditions. <a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> highlights metrics such as:<br>.&nbsp; Developer wallet concentration<br>.&nbsp; Insider ownership<br>.&nbsp; Liquidity lock status<br>.&nbsp; Honeypot detection<br>.&nbsp; Top holder concentration<br>These tools are especially important in meme coin ecosystems, where rug pulls and malicious contracts are common.<br><br><b>Why GMGN.ai Became Popular<br></b><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> gained momentum largely because it simplified on-chain trading for retail users. Traditional decentralized trading tools often require multiple browser tabs, manual wallet monitoring, and external analytics platforms.<br><b>GMGN.ai</b> combined:<br>. Token scanners , Charts , Wallet analytics<br>. Automated execution , Alerts , Copy trading<br>into a unified interface.<br>Many traders also viewed the platform as more advanced than basic token trackers because of its focus on behavioral analytics and automation. Reddit discussions frequently compare GMGN.ai to tools like Dexscreener, Photon, and BonkBot.<br><br><b>Community Feedback and Controversies<br></b>Despite its popularity, <a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> has also generated substantial criticism and controversy.<br>Several community discussions and review pages mention concerns involving:<br>.&nbsp; High transaction fees<br>.&nbsp; Failed copy trades<br>.&nbsp; Unauthorized transfers<br>.&nbsp; Wallet security<br>.&nbsp; Withdrawal issues<br>.&nbsp; Scam accusations<br>Some Reddit users reported significant losses when using automated copy trading systems, arguing that fees and slippage eroded profitability. Others alleged wallet-related security problems, although these claims remain difficult to independently verify.<br><br>There have also been reports of phishing websites impersonating GMGN.ai, which complicates public perception of the platform.<br><br>At the same time, experienced traders within the meme coin community often defend the platform, arguing that meme trading itself is inherently risky and that users must understand wallet security, slippage, and market volatility before participating.<br><br><b>Risks of Using Platforms Like <a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a><br></b>Using any automated crypto trading platform carries substantial risk, especially in speculative sectors such as meme coins.<br>Key risks include:<br>. Extreme volatility , Smart contract exploits , Rug pulls , MEV attacks<br>. Liquidity manipulation , Bot competition , Phishing attacks , Poor risk management<br>Even advanced analytics cannot guarantee profitable trades.<br><br>Meme coin markets are highly sentiment-driven, and prices often collapse as quickly as they rise. Automation tools may improve execution speed, but they also increase the risk of rapid losses if market conditions change unexpectedly.<br><br><b>The Broader Significance of GMGN.ai<br></b><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> reflects a larger shift in crypto trading toward AI-assisted analytics, automation, and on-chain behavioral intelligence.<br>Rather than relying solely on traditional technical analysis, modern crypto traders increasingly use:<br>. Wallet tracking , Social sentiment , Automated execution<br>. Real-time liquidity analysis , Smart money monitoring<br>Platforms like <a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> are helping define this new category of trading infrastructure.<br><br>Whether the platform ultimately becomes a long-term industry player or simply part of the meme coin trading boom, its rapid rise demonstrates how decentralized finance continues evolving toward faster, data-driven trading environments.<br><br><b>Conclusion<br></b><a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> represents both the opportunity and the danger of modern crypto speculation. Its combination of AI-powered analytics, copy trading, wallet intelligence, and automation has made it attractive to traders seeking an edge in fast-moving meme token markets.<br><br>However, the platform also illustrates the risks associated with unregulated crypto ecosystems, where volatility, scams, and security concerns remain major issues. Community reactions remain deeply divided: some traders view <a href=\"https://gmgn.ai/?chain=sol\" class=\"text-primary\">GMGN.ai</a> as an essential trading toolkit, while others warn against using it due to negative experiences.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vjNlViagPO",
+          "_anchor": "article07-5",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
